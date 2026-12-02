@@ -1334,7 +1334,7 @@ const _flagCache = {};         // cache countryCode → flag img URL
 function initMap() {
   if (map) return;
   map = L.map('map',{zoomControl:true}).setView([20.59,78.96],4);
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{
+ L.tileLayer('https://basemaps.cartocdn.com/rastertiles/dark_all/{z}/{x}/{y}.png?key=cb1_5j62_1_d91e51f3a63c90d1629c1292',{
     attribution:'&copy; OpenStreetMap &copy; CARTO', maxZoom:19
   }).addTo(map);
   map.on('click', e=>{
